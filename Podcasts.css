@@ -1,0 +1,60 @@
+
+html, body {
+  height: 100%;
+  margin: 0;
+  
+}
+
+.PODCASTS {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+  background: #fff;
+  overflow-x: hidden;
+}
+
+.PODCASTS h1 {
+  margin: 0;
+  padding: 18px 20px;
+  text-align: center;
+  font-size: 2.6rem;
+  color: #fff;
+  background: linear-gradient(135deg,#667eea 0%);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.feature-image {
+  width: 1000PX;
+  height: 1000PX;               
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+
+.feature-image {
+  width: 60%;
+  height: 100vh;              
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  margin: 0;
+  padding: 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  left: 40px;
+  right: 40px;
+}
+
+.feature-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}

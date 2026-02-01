@@ -1,0 +1,19 @@
+/* .content{
+    text-align: center;
+    align-items: center;
+} */
+ .content {
+  max-width: 800px;
+  margin: 0 auto;        /* centers the content horizontally */
+  padding: 20px;
+  text-align: center;   /* centers text */
+}
+
+/* .content ul {
+  list-style-position: inside;
+  padding: 0;
+} */
+
+/* .content section {
+  margin-top: 30px;
+} */

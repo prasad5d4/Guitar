@@ -1,0 +1,73 @@
+/* Full landing page background */
+/* .landing-container {
+  min-height: 100vh;
+  background-image: url("data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/...");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Heading styling */
+/* 
+.heading {
+  margin-top: 120px;
+  font-size: 3rem;
+  font-weight: bold;
+  color: #ffffff;
+  text-align: center;
+  letter-spacing: 2px;
+
+  /* background: rgba(0, 0, 0, 0.5); */
+  /* padding: 15px 30px;
+  border-radius: 12px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4); */
+ 
+ /* .landing-container {
+  min-height: 100vh;
+  background-image: url(""); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}  */
+
+/* Heading styling */
+/* .heading {
+  margin-top: 120px;
+  font-size: 3rem;
+  font-weight: bold;
+  color: #070300;
+  text-align: center;
+  letter-spacing: 2px; */
+
+  /* background: rgba(0, 0, 0, 0.5); */
+  /* padding: 15px 30px;
+  border-radius: 12px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4); */
+
+
+/* Content box */
+/* .content {
+  margin-top: 40px;
+  max-width: 800px;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 20px;
+  border-radius: 12px;
+  line-height: 1.6;
+} */
+.content {
+  max-width: 800px;
+  margin: 0 auto;     
+  padding: 20px;
+  text-align: center;  
+}
